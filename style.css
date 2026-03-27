@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe4ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTAINER CENTRAL */
+.container {
+    text-align: center;
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+}
+
+/* FOTO */
+.foto {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid pink;
+    object-fit: cover;
+    margin: 20px 0;
+}
+
+/* TEXTO */
+.mensagem {
+    font-size: 18px;
+    color: #d63384;
+}
+
+/* BOTÃO */
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+/* MENSAGEM ESCONDIDA */
+.hidden {
+    display: none;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #ff1493;
+    font-weight: bold;
+}
+
+/* CORAÇÕES */
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 24px;
+    animation: subir 3s linear infinite;
+}
+
+@keyframes subir {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-300px);
+        opacity: 0;
+    }
+}
+
+/* CARTA */
+.carta {
+    margin-top: 30px;
+}
+
+.envelope {
+    width: 200px;
+    height: 120px;
+    background: #ffb6c1;
+    position: relative;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ABA DO ENVELOPE */
+.aba {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ff69b4;
+    clip-path: polygon(0 0, 50% 50%, 100% 0);
+    transform-origin: top;
+    transition: transform 1s;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(100%);
+    transition: transform 1s;
+    font-size: 20px;
+    color: #ff1493;
+    font-weight: bold;
+}
+
+/* ANIMAÇÃO ABRIR */
+.abrir .aba {
+    transform: rotateX(180deg);
+}
+
+.abrir .conteudo {
+    transform: translateY(0);
+}
